@@ -22,31 +22,21 @@ aggressively, so a tagged version is the reliable way to force a refresh after r
 
 ```
 FiveM-Images/
-  Animations/   preview images for ghm-animations (see naming below)
+  Animations/   emote preview clips (see below)
   Vehicles/
   Clothing/
 ```
 
 ## Animations/
 
-Fallback tier for ghm-animations' preview images, one step below the Bablo CDN
-(`assets.babloresources.com`) it normally pulls from and one step above the resource's own
-local `web/custom_previews/` copy.
-
-Two files per animation, same name in each folder:
+Preview clips for the WHIP emote menu (transparent VP9 `.webm`, 192x288), one folder per group:
 
 ```
-Animations/static/<name>.webp    still image
-Animations/hover/<name>.webp     animated, shown on hover
+Animations/Emotes/  Animations/PropEmotes/  Animations/Dances/  Animations/Walks/  Animations/Custom/
 ```
-
-`<name>` is the bare animation name ghm-animations itself uses (`Main:playAnimation`'s
-argument) — the same id the ghm-animations provider in
-[FiveM-Animation-Recorder](https://github.com/Jarvis095/FiveM-Animation-Recorder) uses as its
-output filename, so a captured file can be copied in here unrenamed.
 
 ## Vehicles/ and Clothing/
 
 Not wired up to anything yet. Layout to be decided before first use — vehicle previews will
 likely need a model-hash-based key, clothing likely component+drawable+texture, neither of
-which is the flat name-based scheme Animations/ uses.
+which is the name-based scheme Animations/ uses.
