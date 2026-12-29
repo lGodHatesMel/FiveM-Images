@@ -33,11 +33,11 @@ Fallback tier for ghm-animations' preview images, one step below the Bablo CDN
 (`assets.babloresources.com`) it normally pulls from and one step above the resource's own
 local `web/custom_previews/` copy.
 
-Two files per animation, flat, no subfolders:
+Two files per animation, same name in each folder:
 
 ```
-Animations/<name>.webp            animated hover preview
-Animations/<name>_preview.webp    static poster
+Animations/static/<name>.webp    still image
+Animations/hover/<name>.webp     animated, shown on hover
 ```
 
 `<name>` is the bare animation name ghm-animations itself uses (`Main:playAnimation`'s
